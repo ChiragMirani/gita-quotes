@@ -16,7 +16,7 @@ import requests
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
 
-API = "https://vedicscriptures.github.io/slok/{chapter}/{verse}"
+API = "https://vedicscriptures.github.io/bhagavad-gita/{chapter}/{verse}/"
 
 # Standard verse counts per chapter (Gita = 700 verses total).
 VERSES_PER_CHAPTER = {
